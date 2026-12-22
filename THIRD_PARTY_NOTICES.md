@@ -1,0 +1,2 @@
+# Third-party notices
+This public repository does not distribute third-party code or game assets. Notices for actual release dependencies will be added where required after dependency selection and review.
