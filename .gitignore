@@ -1,0 +1,12 @@
+# Private development tree: ignore everything by default.
+/*
+
+# Public repository metadata only; keep new files private unless explicitly added here.
+!/.gitignore
+!/Readme.md
+!/README.md
+!/License.md
+!/Contributing.md
+!/Security.md
+!/Changelog.md
+!/THIRD_PARTY_NOTICES.md
